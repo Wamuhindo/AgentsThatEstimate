@@ -8,7 +8,7 @@ Mushage.
 It is a discrete-event simulator of a bank branch. Customers arrive, wait, are
 served or give up; each scheduling policy replays exactly the same simulated
 days, so any difference comes from the policy. The archived results are on
-Zenodo (DOI: to be added).
+[Zenodo](https://doi.org/10.5281/zenodo.25730321).
 
 ## Install
 
